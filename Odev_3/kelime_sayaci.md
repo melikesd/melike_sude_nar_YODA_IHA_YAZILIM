@@ -1,0 +1,1 @@
+metin= input("Bir cümle veya paragraf giriniz: ")
